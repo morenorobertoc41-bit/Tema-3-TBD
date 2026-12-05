@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\Projects\\ApiMinimalDapper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2FB358E-D4B7-D695-9526-934C281749BE}|ApiMinimalDapper\\ApiMinimalDapper.csproj|c:\\users\\dell\\desktop\\projects\\apiminimaldapper\\apiminimaldapper\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2FB358E-D4B7-D695-9526-934C281749BE}|ApiMinimalDapper\\ApiMinimalDapper.csproj|solutionrelative:apiminimaldapper\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Projects\\ApiMinimalDapper\\ApiMinimalDapper\\Models\\Estudiante.cs",
+              "RelativeDocumentMoniker": "ApiMinimalDapper\\Models\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Projects\\ApiMinimalDapper\\ApiMinimalDapper\\Models\\Estudiante.cs",
+              "RelativeToolTip": "ApiMinimalDapper\\Models\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T00:27:05.856Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

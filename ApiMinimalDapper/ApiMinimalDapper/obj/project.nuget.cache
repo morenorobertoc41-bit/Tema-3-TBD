@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "V2Zgu9j6Dzs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\DELL\\Desktop\\Projects\\ApiMinimalDapper\\ApiMinimalDapper\\ApiMinimalDapper.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DELL\\.nuget\\packages\\dapper\\2.1.89\\dapper.2.1.89.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\npgsql\\10.0.3\\npgsql.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
