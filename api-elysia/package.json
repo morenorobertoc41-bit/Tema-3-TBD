@@ -1,0 +1,23 @@
+{
+  "name": "api-elysia",
+  "version": "1.0.50",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "bun run --watch src/index.ts"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "7",
+    "dotenv": "^18.0.9",
+    "elysia": "latest",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.4",
+    "@types/node": "^26.6.6",
+    "bun-types": "latest",
+    "prisma": "7",
+    "typescript": "^7.0.2"
+  },
+  "module": "src/index.js"
+}
